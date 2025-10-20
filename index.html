@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Landing page moderna y accesible con Header, Hero, Tarjetas y Footer.">
+  <title>Landing Page Accesible</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <h1>Mi Landing</h1>
+      <nav aria-label="Menú principal">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-label="Sección principal">
+      <div class="container hero-content">
+        <h2>Bienvenido a nuestra landing</h2>
+        <p>Diseñada con accesibilidad, buen rendimiento y responsive design.</p>
+        <a href="#servicios" class="btn">Ver más</a>
+      </div>
+    </section>
+
+    <section id="servicios" class="cards-section" aria-label="Servicios destacados">
+      <h2 class="section-title">Nuestros Servicios</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <img src="img/diseno-web.webp" alt="Icono de diseño web" width="300" height="200">
+          <h3>Diseño Web</h3>
+          <p>Creamos sitios atractivos y funcionales adaptados a tus necesidades.</p>
+        </article>
+        <article class="card">
+          <img src="img/front-end-concept-icon-software-development-kit-idea-thin-line-illustration-service-orchestration-programming-and-coding-responsive-website-design-isolated-outline-drawing-vector.jpg" alt="Icono de desarrollo frontend" width="300" height="200">
+          <h3>Frontend</h3>
+          <p>Experiencias rápidas, accesibles y modernas con las mejores tecnologías.</p>
+        </article>
+        <article class="card">
+          <img src="img/Images_agencia-seo.png" alt="Icono de optimización SEO" width="300" height="200">
+          <h3>SEO</h3>
+          <p>Mejoramos tu posicionamiento en buscadores para atraer más clientes.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" aria-label="Pie de página">
+    <div class="container footer-content">
+      <p>© 2025 Mi Landing. Todos los derechos reservados.</p>
+      <a href="#inicio" class="back-top">Volver arriba ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
