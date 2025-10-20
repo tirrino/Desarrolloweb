@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mini catálogo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Tiendita Local — Catálogo</h1>
+        <div class="controls">
+          <label for="search" class="visually-hidden">Buscar productos</label>
+          <input
+            id="search"
+            type="search"
+            placeholder="Buscar productos..."
+            aria-label="Buscar productos"
+          />
+
+          <label for="category">Categoría</label>
+          <select id="category" aria-label="Filtrar por categoría">
+            <option value="">Todas</option>
+          </select>
+
+          <button id="view-favs" aria-pressed="false">
+            Favoritos <span id="fav-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" id="main">
+      <section aria-labelledby="catalog-title">
+        <h2 id="catalog-title" class="visually-hidden">Listado de productos</h2>
+        <div id="grid" class="grid" role="list"></div>
+        <div id="empty" class="empty" hidden>
+          No hay productos que coincidan.
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal -->
+    <div
+      id="modal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-desc"
+    >
+      <div class="modal-backdrop" data-action="close"></div>
+      <div class="modal-panel" role="document">
+        <button class="modal-close" aria-label="Cerrar" data-action="close">
+          ✕
+        </button>
+        <h3 id="modal-title"></h3>
+        <div class="modal-body">
+          <img id="modal-img" alt="" width="400" height="300"  />
+          <div class="modal-info">
+            <p id="modal-desc"></p>
+            <p><strong>Precio:</strong> <span id="modal-price"></span></p>
+            <p><strong>Stock:</strong> <span id="modal-stock"></span></p>
+            <button id="modal-fav">Añadir a favoritos</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
